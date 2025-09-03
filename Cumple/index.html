@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>🎉 ¡Feliz Cumpleaños, Amor! 🎉</title>
+<style>
+    body {
+        margin: 0;
+        padding: 0;
+        font-family: 'Comic Sans MS', cursive, sans-serif;
+        background: linear-gradient(135deg, #d69799, #f8cbbe);
+        text-align: center;
+        color: #fff;
+        overflow-x: hidden;
+    }
+    header {
+        background-color: rgba(252, 12, 124, 0.8);
+        padding: 20px;
+        font-size: 30px;
+        font-weight: bold;
+        border-bottom: 5px solid #fff;
+    }
+    .content {
+        margin-top: 40px;
+    }
+    .content h1 {
+        font-size: 50px;    
+        animation: bounce 1.5s infinite;
+    }
+    @keyframes bounce {
+        0%, 100% {transform: translateY(0);}
+        50% {transform: translateY(-15px);}
+    }
+    .gallery {
+        display: flex;
+        justify-content: center;
+        gap: 15px;
+        margin: 30px;
+        flex-wrap: wrap;
+    }
+    .gallery img {
+        width: 200px;
+        height: 200px;
+        object-fit: cover;
+        border-radius: 15px;
+        border: 5px solid white;
+        transition: transform 0.5s;
+    }
+    .gallery img:hover {
+        transform: scale(1.1);
+    }
+    .btn-surprise {
+        background-color: #fa0e84;
+        color: white;
+        font-size: 20px;
+        padding: 15px 25px;
+        border: none;
+        border-radius: 30px;
+        cursor: pointer;
+        transition: 0.3s;
+        margin-top: 20px;
+    }
+    .btn-surprise:hover {
+        background-color: rgba;
+    }
+    .hidden-message {
+        display: none;
+        margin-top: 30px;
+        font-size: 25px;
+        color: #fff;
+        background: rgba(255, 20, 147, 0.7);
+        padding: 15px;
+        border-radius: 15px;
+        width: 60%;
+        margin-left: auto;
+        margin-right: auto;
+        animation: fadeIn 1s forwards;
+    }
+    @keyframes fadeIn {
+        from {opacity: 0;}
+        to {opacity: 1;}
+    }
+</style>
+</head>
+<body>
+    <header>🎂 ¡Feliz Cumpleaños, Gran vuelta al Sol! 🎂</header>
+    <div class="content">
+        <h1>Hoy le celebramos a la persona más especial de este mundo 💖</h1>
+        <p style="font-size: 22px;">Gracias a Dios por cuidarte y bendecirte, eres un GRAN HOMBRE 😍</p>
+        <div class="gallery">
+            <img src="Imagenes/Imagen 2m.jpg" alt="Foto 1">
+            <img src="Imagenes/amor 3.jpg" alt="Cumpleaños">
+            <img src="Imagenes/Imagen 1m.jpg" alt="Foto 3">
+        </div>
+        <button class="btn-surprise" onclick="showSurprise()">🎁 Ver Sorpresa 🎁</button>
+        <div class="hidden-message" id="surprise-message">
+            💌 ¡Te amo con todo mi corazón! 💌  
+            🎉 Te mereces lo mejor del mundo porque bien sabes las luchas que has hechp y enfrentado para poder estar ahí donde te encuentras   
+            💕 ¡Feliz Cumpleaños, Cariño Mio! 💕
+            Y aunque ahora las cosas este marchando mal, no pierdo la FE en que vas a triunfar y poder tener las cosas que anhelas.💖"
+            💖TE AMO💖
+        </div>
+    </div>
+
+    <script>
+        function showSurprise() {
+            document.getElementById("surprise-message").style.display = "block";
+            document.body.style.background = "linear-gradient(135deg, #fbc2eb, #a6c1ee)";
+            alert("🎉 ¡Lee lo que dice en la parte de abajo, Te deseo lo mejor!💖 FELIZ CUMPLEAÑOS 💖");
+        }
+    </script>
+</body>
+</html>
